@@ -2,15 +2,24 @@
 
 # Big Blue Safety Screen
 
-Team
+## Team
    * [[Olivia Santiago]]
    * [[Danielle Rapaport]]
    * [[David Hartino]]
 
-Project Description
+## Project Description
 
 adjflajfd;lkasjf;lsaj;dsalkjfsafljd
 
-Data Files
+## Progress Record and Weekly Updates
+  * 17 Jun 2024:  
 
-  * dskfjsa;lkfjas;fdlkj
+## Documentation
+
+### CAD files
+
+### Parts and Purchasing
+
+### Documents
+
+#### ggg
