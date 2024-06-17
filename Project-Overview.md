@@ -5,5 +5,5 @@ Cornell Learning Studios Summer 2024: Projects
 * Torque Converter
 * Mechatronics Studio
 * Engines, CAD, VR, AR
-* MotionStudio
+* Motion Studio
 * ENGRI1170 projects
