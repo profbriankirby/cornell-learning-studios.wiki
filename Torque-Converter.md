@@ -2,4 +2,4 @@ Staff:
 
 [[Alex Eagan]]
 
-Oversight:  Hartino, Kirby
+Oversight:  [[David Hartino]], [[Brian Kirby]]
