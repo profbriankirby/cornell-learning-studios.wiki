@@ -15,9 +15,13 @@ The Wind Tunnel Hotwire Carriage enables users with the ability to maneuver the 
     * The manufacturer error of the holes for the upper motor mount were fixed.
     * Set screw taps were added to the gears and sprockets that will be mounted onto any threaded shaft.
     * Matt placed an order for 8-32 set screws.
+  * 18 Jun 2024:
+    * Finish drilling and tapping the acrylic cap of the carriage.
+    * Sand the steel rim down by at least one millimeter.
 
 ## Documentation
 
+### CAD Files
 DOs and DON'Ts:
    * Box is for long-term storage of non-software files
    * Github is for management of software, codes, scripts, and this wiki
@@ -29,7 +33,7 @@ DOs and DON'Ts:
 DOCUMENTS WE STORE:
    * descriptions of activities
    * user guidelines
-   * CAD files 
+   * CAD
    * Parts and Purchasing
    * Tests, test results
 
