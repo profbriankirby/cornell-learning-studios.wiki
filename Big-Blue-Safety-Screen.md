@@ -3,13 +3,14 @@ Go back to [[Project Overview]]
 # Big Blue Safety Screen
 
 ## Team
-   * [[Olivia Santiago]]
+   * [[Brandon Carmichael]]
+   * [[Cira Diop]]
    * [[Danielle Rapaport]]
-   * [[David Hartino]]
 
 ## Project Description
 
 This describes the activity:
+   * STUDENTS SHOULD FILL THIS OUT
    * SMART goals (specific, measurable, achievable, relevant, time-driven)
    * learning objectives, if it is pedagogy
    * how do we measure success/failure
@@ -18,6 +19,7 @@ This describes the activity:
 
 ## Progress Record and Weekly Updates
   * 17 Jun 2024:  
+  * 24 Jun 2024:  
 
 ## Documentation
 
