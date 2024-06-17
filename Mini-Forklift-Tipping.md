@@ -1,11 +1,12 @@
 Return to [[Project Overview]]
 
+# Mini Forklift Tipping
+
 Team:
    * Activity Owner: [[Alana Homa]]
    * Invested Faculty: [[Hadas Ritz]], [[Fabien Royer]]
    * Other Support: 
 
-# Mini Forklift Tipping
 
 Equipment:
 * what equipment is needed
