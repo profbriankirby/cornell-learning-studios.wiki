@@ -1,4 +1,4 @@
-Projects
+Cornell Learning Studios Summer 2024: Projects
 
 * Toyota 4Y
 * Wind Tunnels
