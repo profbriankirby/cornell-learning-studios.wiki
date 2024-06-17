@@ -8,3 +8,4 @@ Cornell Learning Studios Summer 2024: Projects
 * Motion Studio
 * ENGRI1170 projects
 * [[Mini Forklift Tipping]]
+* [[Professor Kirby Bot]]
