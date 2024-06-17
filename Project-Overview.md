@@ -7,3 +7,4 @@ Cornell Learning Studios Summer 2024: Projects
 * Engines, CAD, VR, AR
 * Motion Studio
 * ENGRI1170 projects
+* [[Mini Forklift Tipping]]
