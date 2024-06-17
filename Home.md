@@ -11,5 +11,5 @@ What Everyone Is Doing Now
 | [[Alison Mangano]] | meet w B, 15Z | 17 Jun | [[Liliana Nasrallah]] | out| 17 Jun |
 | [[Danielle Rapaport]] |  safety screen design, new nacelle | | [[Olivia Santiago]] | [[Big Blue Safety Screen]], new nacelle | 17 Jun |
 | [[Stellar Son]] | ??  | 17 Jun | [[Ashley Son]] | [[Professor Kirby Bot]] | 17 Jun |
-| [[Meilynn Stoll]] | cataloging [[Mini Forklift Tipping]] | 17 Jun | [[Yunxi Wang]] |  [[Big Blue Safety Screen]], new nacelle| 17 Jun |
+| [[Meilynn Stoll]] | cataloging [[Mini Forklift Tipping]] | 17 Jun | [[Autumn Wang]] |  [[Big Blue Safety Screen]], new nacelle| 17 Jun |
 
