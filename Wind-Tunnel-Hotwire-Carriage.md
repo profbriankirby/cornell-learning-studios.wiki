@@ -12,7 +12,9 @@ The Wind Tunnel Hotwire Carriage enables users with the ability to maneuver the 
 
 ## Progress Record and Weekly Updates
   * 17 Jun 2024: 
-  * * test
+    * The manufacturer error of the holes for the upper motor mount were fixed.
+    * Set screw taps were added to the gears and sprockets that will be mounted onto any threaded shaft.
+    * Matt placed an order for 8-32 set screws.
 
 ## Documentation
 
