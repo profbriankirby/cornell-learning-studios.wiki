@@ -12,7 +12,7 @@ The Wind Tunnel Hotwire Carriage enables users with the ability to maneuver the 
 
 ## Progress Record and Weekly Updates
   * 17 Jun 2024: 
-  ** test
+  * * test
 
 ## Documentation
 
