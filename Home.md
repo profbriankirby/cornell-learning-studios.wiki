@@ -1,6 +1,7 @@
 Go to [[Project Overview]] to start
 
 What Everyone Is Doing Now
+
 | Team Member     |  what they are up to             | last updated |
 |-----------------|--------------|-----------|---------|
 | [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun |
