@@ -16,10 +16,13 @@ adjflajfd;lkasjf;lsaj;dsalkjfsafljd
 
 ## Documentation
 
-### CAD files
-
-### Parts and Purchasing
 
 ### Documents
+   * descriptions of activities
+   * user guidelines
+   * CAD files
+   * Parts and Purchasing
+   * Tests, test results
 
-#### ggg
+### Pictures, Videos
+
