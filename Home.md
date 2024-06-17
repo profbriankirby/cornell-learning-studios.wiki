@@ -2,7 +2,7 @@ Go to [[Project Overview]] to start
 
 What Everyone Is Doing Now
 
-* [[Ashley Son]] - help BK with wireless presentation, prof k bot
+* [[Ashley Son]] - [[Professor Kirby Bot]]
 * [[Yunxi Wang]] - or prefer Autumn??
 * [[Alison Mangano]] - 15Z monday morning
 * [[Liliana Nasrallah]] -
