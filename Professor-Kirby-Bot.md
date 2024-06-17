@@ -25,11 +25,13 @@ Deliverables:
 Deadlines:
    * 15 Aug ready to implement in MAE3230--both validated bot and impact-assessment tools
    * 1 Aug validated bot ready
-   * 
+   * 7 July start process of evaluating bot success/failure at reproducing Prof K
+   * 1 July any ChatGPT bot with any engineered prompt in suitable interface
+   * 24 Jun 2024: manual prompt engineering intial sample cases
 
 ## Progress Record and Weekly Updates
   * 17 Jun 2024:  ashley assigned, initial meeting with Kilian
-   * 24 Jun 2024: 
+  * 24 Jun 2024: 
 
 ## Documentation
 
