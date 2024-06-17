@@ -1,1 +1,1 @@
-Welcome to the cornell-learning-studios wiki!
+Go to [[Project Overview]] to start
