@@ -22,6 +22,14 @@ The Wind Tunnel Hotwire Carriage enables users with the ability to maneuver the 
 ## Documentation
 
 ### CAD Files
+Note: The CAD files of this project are not in an ultimate form as some aspects of assembly are contingent upon the state of avilable materials such as the chain and sprocket assembly for the upper motor.
+
+   * Assembly CAD
+   * Steel Rim
+   * Upper Motor Mount
+
+### Assembly Instructions
+   * Can be found [here](https://cornell.box.com/s/h6demxo67k9wcn9fsa2i21bpht4xviw6).
 DOs and DON'Ts:
    * Box is for long-term storage of non-software files
    * Github is for management of software, codes, scripts, and this wiki
