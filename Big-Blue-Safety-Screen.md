@@ -17,6 +17,10 @@ This describes the activity:
    * what is the tangible end product
    * what are deadlines?  not just end deadline but deadlines for waypoints along the way
 
+This project involves designing, building, and optimizing a removable screen that will be placed inside a wind tunnel to catch debris generated during testing. An optimal product will catch small debris but will not significantly affect the operation of the wind tunnel.
+Due to the low cost, straightforwardness, and relative ease of constructing prototypes, this project will likely not require computer-aided modeling. Instead, we will build and test screens using airflow visualization and hot wire testing. These tests will help us determine which designs minimize flow disturbances like pressure drops and recirculation.
+We aim to have at least one prototype designed and possibly constructed by the end of the week of 6/17.
+
 ## Progress Record and Weekly Updates
   * 17 Jun 2024:  
   * 24 Jun 2024:  
