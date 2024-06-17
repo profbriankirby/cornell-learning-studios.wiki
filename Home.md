@@ -4,7 +4,7 @@ What Everyone Is Doing Now
 
 | Team Member     |  what they are up to             | last updated | Team Member     |  what they are up to             | last updated |
 |-----------------|--------------|---------|-----------------|--------------|---------|
-| [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun | [[Jack Bonassar]] | NEEDS ASSIGNMENT | 17 Jun 
+| [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun | [[Jack Bonassar]] | acrylic box| 17 Jun 
 | [[Brandon Carmichael]] | safety screen design, new nacelle | 17 Jun | [[Will Coombs]] | safety screen design, new nacelle | 17 Jun 
 | [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun | [[Jack Bonassar]] | NEEDS ASSIGNMENT | 17 Jun 
 | [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun | [[Jack Bonassar]] | NEEDS ASSIGNMENT | 17 Jun 
