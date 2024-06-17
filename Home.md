@@ -7,7 +7,7 @@ What Everyone Is Doing Now
 * [[Alison Mangano]] - 15Z monday morning
 * [[Liliana Nasrallah]] - out 6/17
 * [[Cira Diop]] - out 6/17
-* [[Olivia Santiago]] - safety screen design, new nacelle
+* [[Olivia Santiago]] - [[Big Blue Safety Screen]], new nacelle
 * [[Stellar Son]] - 
 * [[Julia Deffner]] - 15z monday morning 
 * [[Albert Addo]] - hotwire carriage for wind tunnel
