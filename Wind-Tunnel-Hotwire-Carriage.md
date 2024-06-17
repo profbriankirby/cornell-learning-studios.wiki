@@ -8,15 +8,11 @@ Go back to [[Project Overview]]
 
 ## Project Description
 
-This describes the activity:
-   * SMART goals (specific, measurable, achievable, relevant, time-driven)
-   * learning objectives, if it is pedagogy
-   * how do we measure success/failure
-   * what is the tangible end product
-   * what are deadlines?  not just end deadline but deadlines for waypoints along the way
+The Wind Tunnel Hotwire Carriage enables users with the ability to maneuver the Hotwire Sensor Probe along the orthogonal cross-section of the Big Blue wind tunnel. This allows for analysis of downstream and upstream effects of a wind turbine geometry along different streamlines. The old Hotwire carriage has been redesigned and is in the process of being built.
 
 ## Progress Record and Weekly Updates
-  * 17 Jun 2024:  
+  * 17 Jun 2024: 
+  ** test
 
 ## Documentation
 
