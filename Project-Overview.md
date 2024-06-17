@@ -1,7 +1,10 @@
 Cornell Learning Studios Summer 2024: Projects
 
-* [[Toyota 4Y]]
-* Wind Tunnels
+| Big Projects  | Small Projects |
+| ------------- | ------------- |
+| [[Toyota 4Y]] | [[Big Blue Safety Screen]] |
+|               | [[Big Blue Torque Brake Nacelle]] |
+
 * [[Torque Converter]]
 * Mechatronics Studio
 * Engines, CAD, VR, AR
@@ -9,4 +12,4 @@ Cornell Learning Studios Summer 2024: Projects
 * ENGRI1170 projects
 * [[Mini Forklift Tipping]]
 * [[Professor Kirby Bot]]
-* [[Big Blue Safety Screen]]
+* 
