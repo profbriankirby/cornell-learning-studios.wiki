@@ -2,11 +2,10 @@ Go to [[Project Overview]] to start
 
 What Everyone Is Doing Now
 
-| Team Member     |  what they are up to             | last updated |
-|-----------------|--------------|---------|
-| [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun |
+| Team Member     |  what they are up to             | last updated | Team Member     |  what they are up to             | last updated |
+|-----------------|--------------|---------|-----------------|--------------|---------|
+| [[Albert Addo]] | hotwire carriage for wind tunnel | 17 Jun | [[Jack Bonassar]] | NEEDS ASSIGNMENT |
 
-* [[Jack Bonassar]] - NEEDS ASSIGNMENT
 * [[Brandon Carmichael ]] - safety screen design, new nacelle
 * [[Will Coombs]] -  safety screen design, new nacelle
 * [[Julia Deffner]] - 15z monday morning 
