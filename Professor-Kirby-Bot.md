@@ -9,17 +9,27 @@ Return to [[Project Overview]]
 ## Project Description
 
 
-Train or modify or prompt-engineer an LLM , probably ChatGPT4o (better) or ChatGPT3.5 (cheaper) to respond to student queries in a way that is productive and not counterproductive
+Train or modify or prompt-engineer an LLM , probably ChatGPT4o (better) or ChatGPT3.5 (cheaper) to respond to student queries in a way that is productive and not counterproductive.
 
-This describes the activity:
-   * SMART goals (specific, measurable, achievable, relevant, time-driven)
-   * learning objectives, if it is pedagogy
-   * how do we measure success/failure
-   * what is the tangible end product
-   * what are deadlines?  not just end deadline but deadlines for waypoints along the way
+Deliverables:
+   * LLM that has been prompt-engineered (more likely) or fine-tuned (less likely) to answer fluid mechanical questions (a) precisely and correctly and (b) in a way that is consistent with MAE3230 pedagogy at Cornell (same symbols, language, conventions)
+   * server, hosting, or similar process such that this can be used by MAE3230 students with costs paid by Cornell account
+   * means for quantifying the success or failure of the custom bot:
+      * expert evaluation (e.g. Kirby)
+      * learner evaluation (e.g. students)
+      * hybrid evaluation (e.g. TAs)
+      * LLM evaluation, with benchmarks linked to human evaluation
+   * means for continuous improvement of bot
+   * means for assessing the impact of a "successful" bot in MAE3230 pedagogy
+
+Deadlines:
+   * 15 Aug ready to implement in MAE3230--both validated bot and impact-assessment tools
+   * 1 Aug validated bot ready
+   * 
 
 ## Progress Record and Weekly Updates
-  * 17 Jun 2024:  
+  * 17 Jun 2024:  ashley assigned, initial meeting with Kilian
+   * 24 Jun 2024: 
 
 ## Documentation
 
