@@ -32,7 +32,7 @@ Note: The CAD files of this project are not in an ultimate form as some aspects 
    * Can be found [here](https://cornell.box.com/s/h6demxo67k9wcn9fsa2i21bpht4xviw6).
 
 
-
+---------------------------------------------------------------------------
 DOs and DON'Ts:
    * Box is for long-term storage of non-software files
    * Github is for management of software, codes, scripts, and this wiki
