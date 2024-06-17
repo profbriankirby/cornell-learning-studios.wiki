@@ -9,3 +9,4 @@ Cornell Learning Studios Summer 2024: Projects
 * ENGRI1170 projects
 * [[Mini Forklift Tipping]]
 * [[Professor Kirby Bot]]
+* [[Big Blue Safety Screen]]
