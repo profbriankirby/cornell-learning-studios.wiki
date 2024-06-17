@@ -5,16 +5,16 @@ What Everyone Is Doing Now
 * [[Ashley Son]] - [[Professor Kirby Bot]]
 * [[Yunxi Wang]] - or prefer Autumn??
 * [[Alison Mangano]] - 15Z monday morning
-* [[Liliana Nasrallah]] -
-* [[Cira Diop]] - 
-* [[Olivia Santiago]] - 
-* [[Stellar Son]] - 15z monday morning
+* [[Liliana Nasrallah]] - out 6/17
+* [[Cira Diop]] - out 6/17
+* [[Olivia Santiago]] - safety screen design, new nacelle
+* [[Stellar Son]] - 
 * [[Julia Deffner]] - 15z monday morning 
-* [[Albert Addo]] - wind tunnel finishup with hartino
-* [[Danielle Rappaport]] - 
+* [[Albert Addo]] - hotwire carriage for wind tunnel
+* [[Danielle Rappaport]] -  safety screen design, new nacelle
 * [[Jack Bonassar]] - NEEDS ASSIGNMENT
-* [[Brandon Carmichael ]] -
-* [[Will Coombs]] - 
-* [[Alex Eagan]] -
+* [[Brandon Carmichael ]] - safety screen design, new nacelle
+* [[Will Coombs]] -  safety screen design, new nacelle
+* [[Alex Eagan]] - 15z monday morning
 * [[Roberto Gargia]] - 15z monday morning
-* [[Meilynn Stoll ]] - just finsihed statics stuff 
+* [[Meilynn Stoll ]] - static catalogging [?]
