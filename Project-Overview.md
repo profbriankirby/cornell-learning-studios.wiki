@@ -8,3 +8,4 @@ Cornell Learning Studios Summer 2024: Projects
 | [[Motion Studio]]        | [[ENGRI 1170]] |
 |                          | [[Mini Forklift Tipping]] | 
 |                          | [[Professor Kirby Bot]] |
+|                          | [[Wind Tunnel Hotwire Carriage]] |
